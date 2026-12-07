@@ -189,9 +189,17 @@
   .separator {
     border: 0;
     border-top: 1px solid var(--rule);
-    margin: 35px 0;
+    margin: 35px 0 20px;
   }
 
+  /* TEXTE CERTIFICATS — même police et taille que .intro */
+  .intro-certifs {
+    font-family: Garamond, "Times New Roman", serif;
+    font-size: 1.26rem;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+  
   /* RANGÉE DE 3 BLOCS (N°8 à N°10) — 3 colonnes sur ordinateur ET mobile */
   .projects-grid.projects-grid--trio {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -319,7 +327,15 @@
       margin-top: 72px;
       padding-top: 40px;
     }
+    
+    .separator {
+      margin-bottom: 35px;
+    }
 
+    .intro-certifs {
+      font-size: 1.26rem;
+    }
+    
     .contact {
       gap: 18px;
       flex-direction: column;
@@ -350,7 +366,7 @@
   </header>
 
   <!-- Bloc principal — pleine largeur -->
-  <p class="intro">comptabilité x économie x finance x innovation</p>
+  <p class="intro">Projets | comptabilité x économie x finance x innovation</p>
   
   <section class="featured" aria-labelledby="featured-title-1">
     <h2 id="featured-title-1">Titre</h2>
@@ -416,8 +432,22 @@
   <!-- Séparateur -->
   <hr class="separator">
 
+  <!-- Texte certificats -->
+  <p class="intro-certifs">Parcours académique et professionnel</p>
+  
   <!-- Rangée de 3 blocs -->
   <div class="projects-grid projects-grid--trio">
+
+    <article class="card">
+      <div class="featured-top">
+        <div class="featured-number">2025-26</div>
+      </div>
+      <h3>Master Innovation et entreprise</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://drive.google.com/file/d/1qnQ08-NroCXnpEH59DE-ySr1cnTcdlhF/view?usp=sharing" target="_blank" rel="noopener">
+        Paris-Saclay →
+      </a>
+    </article>
 
     <article class="card">
       <div class="featured-top">
@@ -443,6 +473,17 @@
 
     <article class="card">
       <div class="featured-top">
+        <div class="featured-number">2022-2024</div>
+      </div>
+      <h3>Chargé d'appui opérationnel</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://jcag-analytics.github.io/portfolio/" target="_blank" rel="noopener">
+        Cabinets ministériels →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="featured-top">
         <div class="featured-number">2020</div>
       </div>
       <h3>Data Science</h3>
@@ -452,6 +493,17 @@
       </a>
     </article>
 
+    <article class="card">
+      <div class="featured-top">
+        <div class="featured-number">2018</div>
+      </div>
+      <h3>BSc Financial Economics</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://drive.google.com/file/d/1ywrS-SqgLDvnlQwe1_chQSTk8NbI3DxG/view?usp=sharing" target="_blank" rel="noopener">
+        Birkbeck College →
+      </a>
+    </article>
+    
   </div>
   
   <footer>
