@@ -229,12 +229,20 @@
     padding-bottom: 2px;
   }
 
-  @media (max-width: 640px) {
+@media (max-width: 640px) {
     .projects-grid--trio .card {
       min-height: 0;
-      aspect-ratio: 1 / 1; /* blocs carrés sur mobile */
+      aspect-ratio: auto;
+      padding-top: 10px;
+      padding-bottom: 10px;
     }
-  }
+    .projects-grid--trio .card .featured-desc {
+      margin-bottom: 0;
+    }
+    .projects-grid--trio .card .featured-link {
+      margin-top: auto;
+    }
+}
 
   /* FOOTER */
   footer {
@@ -444,7 +452,7 @@
         <div class="featured-number">2026</div>
       </div>
       <h3>AI for Data Analysis</h3>
-      <p class="featured-desc">À venir</p>
+      <p class="featured-desc">Exploiter l'IA générative pour nettoyer, analyser et visualiser des données business afin d'orienter la prise de décision.</p>
       <a class="featured-link" href="https://drive.google.com/file/d/1rV0QhzV-WTkdg6O9BJpZ56Dp_wvps0zq/view" target="_blank" rel="noopener">
         Google →
       </a>
@@ -455,7 +463,7 @@
         <div class="featured-number">2020</div>
       </div>
       <h3>Data Science</h3>
-      <p class="featured-desc">À venir</p>
+      <p class="featured-desc">Dialoguer avec des équipes data et interpréter une analyse de régression pour éclairer des décisions métier fondées sur la donnée.</p>
       <a class="featured-link" href="https://drive.google.com/file/d/1dNNxwPDNkE47T9FSIe5fbTCPFA38ZiTt/view" target="_blank" rel="noopener">
         General Assembly →
       </a>
