@@ -184,6 +184,58 @@
     align-self: flex-start;
   }
 
+    /* SÉPARATEUR — ligne entre la rangée N°6/N°7 et la rangée de 3 blocs */
+  .separator {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 35px 0;
+  }
+
+  /* RANGÉE DE 3 BLOCS (N°8 à N°10) — 3 colonnes sur ordinateur ET mobile */
+  .projects-grid.projects-grid--trio {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(10px, 3.3vw, 27px);
+  }
+
+  .projects-grid--trio .card {
+    padding: clamp(12px, 2.6vw, 24px) clamp(10px, 2.4vw, 22px);
+    min-height: 217px; /* même hauteur que les blocs N°6 et N°7 */
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  .projects-grid--trio .card .featured-top {
+    margin-bottom: clamp(4px, 1vw, 8px);
+  }
+
+  .projects-grid--trio .card .featured-number {
+    font-size: clamp(0.7rem, 1.8vw, 0.8rem);
+  }
+
+  .projects-grid--trio .card h3 {
+    font-size: clamp(1rem, 2.6vw, 1.2rem);
+    margin-bottom: clamp(6px, 1.4vw, 10px);
+  }
+
+  .projects-grid--trio .card .featured-desc {
+    font-size: clamp(0.9rem, 2.3vw, 1.05rem);
+    margin-bottom: clamp(10px, 2.6vw, 22px);
+    flex-grow: 1;
+  }
+
+  .projects-grid--trio .card .featured-link {
+    font-size: clamp(0.65rem, 1.7vw, 0.8rem);
+    letter-spacing: 0.12em;
+    padding-bottom: 2px;
+  }
+
+  @media (max-width: 640px) {
+    .projects-grid--trio .card {
+      min-height: 0;
+      aspect-ratio: 1 / 1; /* blocs carrés sur mobile */
+    }
+  }
+
   /* FOOTER */
   footer {
     margin-top: 30px;
@@ -366,6 +418,47 @@
 
   </div>
 
+  <!-- Séparateur -->
+  <hr class="separator">
+
+  <!-- Rangée de 3 blocs -->
+  <div class="projects-grid projects-grid--trio">
+
+    <article class="card">
+      <div class="featured-top">
+        <div class="featured-number">N°8</div>
+      </div>
+      <h3>Titre</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://jcag-analytics.github.io/portfolio/" target="_blank" rel="noopener">
+        GitHub →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="featured-top">
+        <div class="featured-number">N°9</div>
+      </div>
+      <h3>Titre</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://jcag-analytics.github.io/portfolio/" target="_blank" rel="noopener">
+        GitHub →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="featured-top">
+        <div class="featured-number">N°10</div>
+      </div>
+      <h3>Titre</h3>
+      <p class="featured-desc">À venir</p>
+      <a class="featured-link" href="https://jcag-analytics.github.io/portfolio/" target="_blank" rel="noopener">
+        GitHub →
+      </a>
+    </article>
+
+  </div>
+  
   <footer>
     <nav class="contact" aria-label="Contact">
       <a href="mailto:[REMPLIR]">Email</a>
