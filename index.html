@@ -268,18 +268,21 @@
   }
 
   .contact a {
-    font-family: Garamond, "Times New Roman", serif;
-    color: var(--muted);
-    font-size: 1.2rem;
-    line-height: 1.55;
-    border-bottom: 1px solid var(--rule);
+    display: inline-block;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    border-bottom: 2px solid var(--accent);
     padding-bottom: 3px;
-    transition: border-color 0.2s ease;
+    transition: opacity 0.2s ease;
   }
 
   .contact a:hover,
   .contact a:focus-visible {
-    border-color: var(--accent);
+    opacity: 0.7;
   }
 
   .copyright {
