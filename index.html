@@ -281,8 +281,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 28px;
-    padding-bottom: 20px;
-    margin-bottom: 14px;
+    padding-bottom: 0;
+    margin-bottom: 0;
     justify-content: center;
   }
 
@@ -365,8 +365,8 @@
     .header-contact {
       gap: 18px;
       flex-direction: column;
-      padding-bottom: 35px;
-      margin-bottom: 35px;
+      padding-bottom: 0;
+      margin-bottom: 0;
     }
   }
 
@@ -389,16 +389,16 @@
 
 <main class="container">
 
-  <!-- ===================== PRÉSENTATION 1 ===================== -->
-  <header>
-    <h1>CE QUE J'AI APPRIS</h1>
-  </header>
-
-  <!-- Contact (sans barre latérale) -->
+  <!-- Contact -->
   <nav class="header-contact" aria-label="Contact">
     <a href="mailto:jeancharles.gardes@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/jean-charles-adriaenssens-gardes/" target="_blank" rel="noopener">LinkedIn</a>
   </nav>
+
+  <!-- ===================== PRÉSENTATION 1 ===================== -->
+  <div class="section-header">
+    <h2>CE QUE J'AI APPRIS</h2>
+  </div>
 
   <!-- Ligne 1 de trio + bloc rectangulaire + Ligne 2 de trio -->
   <div class="projects-grid projects-grid--trio">
